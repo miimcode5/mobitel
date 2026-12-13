@@ -310,17 +310,34 @@ export function ShopPage() {
   return (
     <div className="bg-white">
       {/* Page header */}
-      <div className="bg-[#F6F7F9] border-b border-[#ECECEE]">
-        <div className="container-shell py-10 sm:py-14">
-          <div className="flex items-center gap-2 text-xs text-[#858991] mb-4">
-            <Link to="/" className="hover:text-[#101114]">خانه</Link>
+      <div className="relative bg-[#0F1013] overflow-hidden border-b border-white/5">
+        <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(ellipse 60% 70% at 80% 30%, rgba(255,112,46,0.28), transparent 60%), radial-gradient(ellipse 40% 50% at 10% 80%, rgba(255,112,46,0.12), transparent 60%)' }} />
+        <div className="absolute inset-0 opacity-[0.05]" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.8) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.8) 1px, transparent 1px)', backgroundSize: '56px 56px' }} />
+        <div className="absolute -top-20 left-10 w-64 h-64 bg-[#FF702E]/20 rounded-full blur-[90px]" />
+        <div className="container-shell relative py-12 sm:py-16">
+          <div className="flex items-center gap-2 text-xs text-white/45 mb-5">
+            <Link to="/" className="hover:text-white transition-colors">خانه</Link>
             <ChevronDown size={12} className="rotate-90" />
-            <span className="text-[#101114]">فروشگاه</span>
+            <span className="text-white/80">فروشگاه</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#101114] mb-2">{pageTitle}</h1>
-          <p className="text-sm text-[#6B6E75]">
-            {loading ? 'در حال بارگذاری...' : `${toFaDigits(filtered.length)} محصول`}
-          </p>
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+            <div>
+              <span className="inline-flex items-center gap-2 text-[#FF702E] text-[11px] font-bold tracking-[0.2em] uppercase mb-4">
+                <span className="w-6 h-px bg-[#FF702E]" />
+                MOBITEL STORE
+              </span>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-3 tracking-tight">{pageTitle}</h1>
+              <p className="text-sm text-white/55">
+                {loading ? 'در حال بارگذاری محصولات...' : `${toFaDigits(filtered.length)} محصول برای شما`}
+              </p>
+            </div>
+            <div className="hidden sm:flex items-center gap-3">
+              <div className="px-5 py-4 rounded-2xl bg-white/[0.06] border border-white/10 backdrop-blur">
+                <p className="text-[10px] text-white/45 mb-1">انتخاب هوشمند</p>
+                <p className="text-sm font-bold text-white">اصالت + قیمت شفاف</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
