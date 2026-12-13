@@ -22,7 +22,7 @@ export function ResetPasswordPage() {
           const { error: err } = await supabase.auth.exchangeCodeForSession(code);
           if (err) throw err;
           // clean url
-          window.history.replaceState({}, '', '/auth/reset-password');
+          window.history.replaceState({}, '', `${import.meta.env.BASE_URL}auth/reset-password`);
         }
       } catch (e: any) {
         setError(e?.message || 'لینک بازیابی معتبر نیست.');

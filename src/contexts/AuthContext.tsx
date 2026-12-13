@@ -123,7 +123,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signUp = useCallback(
     async (data: { fullName: string; phone: string; email: string; password: string }) => {
       try {
-        const redirectTo = `${window.location.origin}/auth/callback`;
+        const redirectTo = `${window.location.origin}${import.meta.env.BASE_URL}auth/callback`;
         const { data: res, error } = await supabase.auth.signUp({
           email: data.email,
           password: data.password,
@@ -161,7 +161,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const resetPassword = useCallback(async (email: string) => {
     try {
-      const redirectTo = `${window.location.origin}/auth/reset-password`;
+      const redirectTo = `${window.location.origin}${import.meta.env.BASE_URL}auth/reset-password`;
       const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo });
       if (error) return { error: translateAuthError(error.message) };
       return {};

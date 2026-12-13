@@ -71,7 +71,7 @@ export function AccountPage() {
       if (data === true) {
         toast.success('دسترسی مدیر فعال شد. صفحه را رفرش کنید.');
         await refreshProfile();
-        window.location.href = '/admin';
+        window.location.href = `${import.meta.env.BASE_URL}admin`;
       } else {
         toast.error('مدیر سیستم قبلاً تعیین شده است.');
       }

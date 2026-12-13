@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { supabase } from '@/lib/supabase';
 
 export function AuthCallbackPage() {
@@ -40,7 +40,7 @@ export function AuthCallbackPage() {
             <>
               <h1 className="text-xl font-extrabold text-[#101114] mb-3">مشکلی پیش آمد</h1>
               <p className="text-sm text-[#6B6E75] mb-6">{error}</p>
-              <a href="/login" className="btn btn-primary">رفتن به ورود</a>
+              <Link to="/login" className="btn btn-primary">رفتن به ورود</Link>
             </>
           ) : (
             <>
