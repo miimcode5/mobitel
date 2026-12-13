@@ -7,7 +7,7 @@ export function AboutPage() {
     <div className="bg-white">
       <section className="bg-[#101114] text-white py-20 sm:py-28 relative overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=1600&q=70&auto=format&fit=crop" alt="" className="w-full h-full object-cover" />
+          <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=1600&q=70&auto=format&fit=crop" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="container-shell relative z-10">
           <p className="text-[#FF702E] text-xs font-bold tracking-[0.2em] uppercase mb-4" style={{ fontFamily: 'var(--font-en)' }}>About MOBITEL</p>
@@ -40,7 +40,7 @@ export function AboutPage() {
             </Link>
           </div>
           <div className="rounded-[28px] overflow-hidden aspect-[4/5] bg-[#F3F3F3]">
-            <img src="https://images.unsplash.com/photo-1611472173362-3f53dbd65d80?w=1200&q=80&auto=format&fit=crop" alt="فروشگاه موبی‌تل" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=1200&q=80&auto=format&fit=crop" alt="فروشگاه موبی‌تل" className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
